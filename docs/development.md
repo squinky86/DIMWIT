@@ -8,10 +8,10 @@ The application is Jekyll plus Alpine.js, with no backend or model integration. 
 
 ## Local setup
 
-Use Node 26 LTS and Ruby 4.0, as selected in `.node-version` and `.ruby-version`. These identifiers follow stable patch releases within their series. Install Bundler 4.1.0, a compiler, Ruby development headers, and OpenSSL development libraries where your platform requires them.
+Use Node 26 LTS and Ruby 4.0, as selected in `.node-version` and `.ruby-version`. These identifiers follow stable patch releases within their series. Install Bundler 4.1.1, a compiler, Ruby development headers, and OpenSSL development libraries where your platform requires them.
 
 ```sh
-gem install bundler -v 4.1.0
+gem install bundler -v 4.1.1
 bundle config set --local path vendor/bundle
 bundle install
 npm ci
@@ -63,13 +63,15 @@ Run `node scripts/check-dependencies.mjs` for a read-only report using Node, Rub
 
 ### Current upstream constraints
 
-The [#21 dependency review](https://github.com/squinky86/DIMWIT/issues/21) updated Bundler to 4.1.0, kramdown to 2.6.1, and sass-embedded to 1.108.2 on 2026-11-16. Jekyll 4.4.1 and Alpine 3.17.5 remain the current stable parent dependencies reviewed for this release. Jekyll's published requirements exclude these newer gem majors:
+On 2026-11-25, the dependency review updated Alpine’s transitive packages `@vue/reactivity` and `@vue/shared` to 3.5.46, Jekyll’s `addressable` dependency to 2.10.0, and Bundler to 4.1.1. [Dependency review #22](https://github.com/squinky86/DIMWIT/issues/22)
+
+Jekyll 4.4.1 and Alpine 3.17.5 were the latest stable releases at review time. The five upgrades below require a newer Jekyll or terminal-table release that permits the listed major version.
 
 <div class="table-scroll" role="region" aria-label="Reviewed gem versions and dependency requirements" tabindex="0" markdown="1">
 
 | Gem | Compatible version in the lockfile | Newer version reviewed | Required range |
 | --- | --- | --- | --- |
-| `json` | 2.21.2 | 3.1.0 | Jekyll: `~> 2.6` |
+| `json` | 2.21.2 | 3.2.0 | Jekyll: `~> 2.6` |
 | `liquid` | 4.0.4 | 5.14.0 | Jekyll: `~> 4.0` |
 | `rouge` | 4.7.0 | 5.1.0 | Jekyll: `>= 3.0, < 5.0` |
 | `terminal-table` | 3.0.2 | 4.0.0 | Jekyll: `>= 1.8, < 4.0` |

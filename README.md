@@ -34,10 +34,10 @@ Development goes directly to `main` / HEAD throughout alpha and beta, without de
 
 ## Development
 
-Use Node 26 LTS, Ruby 4.0, and Bundler 4.1.0. The version files select the current patch within each runtime series. Install the compiler and Ruby development headers required by your platform, then run:
+Use Node 26 LTS, Ruby 4.0, and Bundler 4.1.1. The version files select the current patch within each runtime series. Install the compiler and Ruby development headers required by your platform before running these commands.
 
 ```sh
-gem install bundler -v 4.1.0
+gem install bundler -v 4.1.1
 bundle config set --local path vendor/bundle
 bundle install
 npm ci

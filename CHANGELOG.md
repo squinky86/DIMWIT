@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Added a keyboard-accessible Dark mode switch in the shared header. Light remains the default; the selected theme persists locally across reloads and application/documentation pages. Inspection text is never stored.
+- Updated `@vue/reactivity` and `@vue/shared` to 3.5.46, `addressable` to 2.10.0, and Bundler to 4.1.1. [Dependency review #22](https://github.com/squinky86/DIMWIT/issues/22)
 
 ## 0.1.0 — 2026-11-16
 
